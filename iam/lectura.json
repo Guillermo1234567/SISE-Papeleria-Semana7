@@ -4,7 +4,8 @@
     {
       "Effect": "Allow",
       "Action": [
-        "dynamodb:GetItem"
+        "dynamodb:GetItem",
+        "dynamodb:PutItem"
       ],
       "Resource": "arn:aws:dynamodb:us-east-1:000000000000:table/cloud-productos"
     }
